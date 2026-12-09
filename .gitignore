@@ -1,0 +1,10 @@
+*.p12
+*.keystore
+*.jks
+*.password
+session.dpapi
+tasks.json
+appearance.json
+done.json
+edge-profile/
+edge-collect/
