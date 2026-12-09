@@ -1,0 +1,4 @@
+<resources>
+    <color name="widget_surface">@android:color/system_accent1_50</color>
+    <color name="widget_accent">@android:color/system_accent1_700</color>
+</resources>
