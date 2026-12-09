@@ -1,5 +1,0 @@
-<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:minWidth="104dp" android:minHeight="105dp" android:minResizeWidth="104dp" android:minResizeHeight="105dp"
-    android:targetCellWidth="2" android:targetCellHeight="2" android:initialLayout="@layout/course_widget_compact"
-    android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen"
-    android:updatePeriodMillis="1800000"/>
