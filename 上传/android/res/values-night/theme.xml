@@ -1,0 +1,11 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <color name="widget_surface">#202A3B</color>
+    <color name="widget_ink">#EDF3FD</color>
+    <color name="widget_accent">#BDD0FF</color>
+    <color name="widget_quiet">#B5C5DD</color>
+</resources>

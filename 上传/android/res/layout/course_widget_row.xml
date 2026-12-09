@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_task" android:layout_width="match_parent" android:layout_height="40dp"
+    android:orientation="vertical" android:gravity="center_vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/widget_task_title" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:singleLine="true" android:ellipsize="end"
+            android:textColor="@color/widget_ink" android:textSize="13sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/widget_task_due" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginStart="5dp" android:singleLine="true"
+            android:textColor="@color/widget_accent" android:textSize="11sp"/>
+    </LinearLayout>
+    <TextView android:id="@+id/widget_task_details" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:singleLine="true" android:ellipsize="end"
+        android:textColor="@color/widget_quiet" android:textSize="11sp"/>
+</LinearLayout>
